@@ -74,7 +74,7 @@ const Home = ({ darkMode, setActiveSection }) => {
             View My Work
           </button>
           <a
-  href="https://drive.google.com/file/d/1kEUUfFM1HJDtUqQV1rw2F0fVel-ouPce/view"
+  href="https://drive.google.com/file/d/1kVaELoX4LdF3314dFSpNkv6PRrCjc8IY/view"
   target="_blank"
   rel="noopener noreferrer"
   className={`px-8 py-3 rounded-full font-semibold transition-all hover:scale-105 flex items-center justify-center space-x-2 ${

@@ -92,4 +92,8 @@ export const skills = [
     name: "Postman",
     logo: "https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg",
   },
+  {
+    name: "Kafka",
+    logo: "https://raw.githubusercontent.com/devicons/devicon/master/icons/apachekafka/apachekafka-original.svg",
+  }
 ];
