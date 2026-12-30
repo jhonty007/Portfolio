@@ -13,7 +13,7 @@ export const projects = [
     title: "Blog Platform",
     shortDescription: "A markdown-powered blog platform with a modern UI and backend API integration.",
     fullDescription:
-      "This blog system allows users to create and manage content using markdown. It’s built with React for the frontend and Node.js for backend API communication.",
+      "This blog system allows users to create and manage content using markdown. It’s built on React for the frontend and Node.js for backend API communication.",
     technologies: ["React", "Node.js", "MongoDB"],
     image: "https://images.unsplash.com/photo-1522199710521-72d69614c702?auto=format&fit=crop&w=800&q=80",
     liveUrl: "#",
